@@ -1,0 +1,17 @@
+{
+  "name": "prueba",
+  "version": "1.0.0",
+  "description": "concepto de node.js",
+  "keywords": [
+    "mudules",
+    "argument",
+    "commons"
+  ],
+  "license": "ISC",
+  "author": "vischi carlos",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
